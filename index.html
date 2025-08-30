@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rick and Morty Characters</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <h1>Rick and Morty Characters</h1>
+    </nav>
+
+    <main>
+        <!-- Página principal con grid de personajes -->
+        <div id="characters-page" class="page active">
+            <div class="container">
+                <div id="loading" class="loading">Cargando personajes...</div>
+                <div id="characters-grid" class="characters-grid"></div>
+            </div>
+        </div>
+
+        <!-- Página de detalle del personaje -->
+        <div id="character-detail-page" class="page">
+            <div class="container">
+                <button id="back-button" class="back-button">← Volver</button>
+                <div id="character-detail" class="character-detail"></div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
